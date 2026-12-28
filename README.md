@@ -65,7 +65,7 @@ It takes about ten seconds, needs no network, and writes every table to `results
 - Some studies print one figure in two ways. Bangladesh 2020, for example, has 43.7 in one table and 43.8 in its abstract. `published_costs.csv` gives the value tested.
 - The papers were searched for and read, and the code written and run, with AI tools (Claude, Anthropic).
 - No text or figures of the studies are copied here beyond short factual entries. The studies' own licenses apply to the studies.
-- ${\color{red} Reach out to the corresponding Author for the code to generate the figures and any questions you may have: Mbazor Jeremiah (jeresuccess_at_gmail_dot_com)}$
+- $\color{red} {\text{Reach out to the corresponding Author for the code to generate the figures and any questions you may have: Mbazor Jeremiah (jeresuccess_at_gmail_dot_com)}}
 
 
 ## License and citation
