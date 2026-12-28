@@ -1,0 +1,17 @@
+﻿key,cls,country,stated,implied_low,implied_high,median_abs_rate_gap,median_abs_cost_gap_pct,implied_capital_multiple,status
+china2015,plain,China,7.4,7.1661,7.1661,0.2339,2.6721,0.9647,not comparable
+colombia2025,plain,Colombia,10.4,4.1525,4.7856,5.931,81.8865,0.427,outside
+colombia2025b,plain,Colombia,4.75,4.8672,4.8672,0.1172,0.7452,1.0164,inside
+indonesia2021,plain,Indonesia,10,10.194,12.1865,1.7247,14.4275,1.2319,outside
+indonesia2023,plain,Indonesia,"5, 7, 10",6.6192,11.5085,1.6192,12.2722,1.2551,outside
+mexico2004,plain,Mexico,8,8.4121,8.4121,0.4121,3.1124,1.0532,inside
+mongolia2026,plain,Mongolia,9,9.0058,9.0058,0.0058,0.0571,1.0007,inside
+uganda2022,plain,Uganda,5,5.0001,5.0001,0.0001,0.0009,1.0,inside
+uzbekistan2026,plain,Uzbekistan,10,9.6488,9.6488,0.3512,3.2911,0.9536,inside
+uzbekistan2026smr,plain,Uzbekistan,"3, 7, 10",3.0019,10.0027,0.0019,0.0214,1.0003,inside
+vietnam2026,plain,Vietnam,10,10.0023,10.0023,0.0023,0.0259,1.0003,inside
+bangladesh2020,finance,Bangladesh,10,3.6382,3.7714,6.2635,128.6406,0.3497,outside
+bangladesh2022,finance,Bangladesh,9.26,7.0113,7.0113,2.2487,28.8596,0.7083,outside
+bangladesh2026,finance,Bangladesh,5,5.7942,5.7942,0.7942,11.1012,1.1712,inside
+cameroon2026,finance,Cameroon,15,12.1247,16.4758,2.1755,23.6563,0.9119,undecided
+india2018,finance,India,10.19,18.4751,18.4751,8.2851,48.8583,2.2105,outside

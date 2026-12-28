@@ -1,0 +1,20 @@
+﻿key,class,stated_rate_pct,rate_basis,target,unit,case,where,testable,note
+bangladesh2020,finance model,10,not stated,49.5; 47.5; 46.0; 43.7; 63.7; 61.6; 59.4; 57.5; 82.5,USD/MWh,"nine cases, no base case named",sections 5.1 to 5.3,implied rate only,FINPLAN with debt and tax
+bangladesh2022,finance model,9.26 after tax,not stated; formula inflates costs,93.6,USD/MWh (2010),"base case, 2400 MW",abstract; Table 6,implied rate only,separate terms for return on equity and cost of debt
+bangladesh2026,finance model,5 (deterministic case; 3 to 7 in the simulation),not stated,73.33,USD/MWh,deterministic base case (abstract leads with the simulated mean 84.26),section 3,implied rate only,loan repayment in the printed formula
+cameroon2026,finance model,15,not stated,169.74,EUR/MWh,base case at 15%,section 3.2,implied rate only,FINPLAN; construction time not stated
+india2018,finance model,10.19,not stated; formula inflates costs,139.3,USD/MWh (2010),light water reactor once-through,headline table,implied rate only,separate terms for return on equity and cost of debt
+china2015,plain,7.4 before tax,"nominal, no inflation stated: not comparable",55.99,USD/MWh (2015),AP1000 base case,results,yes,construction interest included: its Figure 15 applies it
+colombia2025,plain,10.4,not stated,77.71,USD/MWh,"median, base scenario",abstract; Table 5,yes,life not stated: 40 to 60 years
+colombia2025b,plain,4.75,real,232.15,USD/MWh (2024),"real, deterministic (abstract leads with nominal 278.687)",Table 7.2,yes,
+indonesia2021,plain,10,not stated,China 36; Korea 58; Japan 116,USD/MWh,"three vendor plants, no base case named",abstract,yes,
+indonesia2023,plain,"5, 7, 10 for each plant in turn",not stated,"CAREM-25 128.1, 153.1, 194.1; KLT-40S 124.2, 150.7, 194.0; HTR-PM 87.8, 97.2, 112.8; CAREM-100 61.2, 73.8, 94.6; VBER-300 60.2, 72.8, 93.5",USD/MWh (2030),"five plants at 5, 7 and 10%, no base case named",Figs 9 and 11 labels; Table 7,yes,
+mexico2004,plain,8,not stated,28.98,USD/MWh,"ABWR at 8%, the design and rate the paper tabulates; the other 14 points shown beside it",Figure 4 data table,yes,
+mongolia2026,plain,9,real,232,USD/MWh (2026),"on budget, 9% real (abstract leads with the simulated mean 486)",abstract; p. 13,yes,
+uganda2022,plain,5,not stated,78.01,USD/MWh (2020),"small reactor, 5%",abstract; Table 5,yes,"its formula has no construction interest, so the unstated build time is not needed"
+uzbekistan2026,plain,10,real,114.7,USD/MWh,"VVER-1000, 10% real",section 3.1,yes,
+uzbekistan2026smr,plain,"3, 7, 10 in order",real,89.7; 140.7; 191.4,USD/MWh (2025),"stated cost at 3, 7 and 10%, no base rate named",Table 3,yes,
+vietnam2026,plain,10,real,170.3,USD/MWh (2025),"small reactor 2030, 10% real",abstract; section 3.1,yes,
+indonesia2026b,plain,"5, 7 or 10: not stated beside the table",nominal in the system model,HTR-PM 38.2; Thorcon 38.5; CAREM-25 42.0; KLT-40S 44.4; BWRX-300 46.7; VOYGR 53.2; RITM-200N 57.3; ACP100 58.7; SMART 58.7; SMR-160 73.9,USD/MWh,ten designs,Table 12,no,the discount rate behind the table is not stated
+mexico2021,plain,4.84,not stated,61.17,USD/MWh,central case,Table 4,no,"construction time not stated, and the result depends on it"
+thailand2010,plain,5,not stated,29,USD/MWh (2007),"label in a chart, whose bar sits near 32",Figure 3,no,target uncertain by more than the tolerance; construction time not stated

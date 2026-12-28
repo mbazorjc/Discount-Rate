@@ -1,0 +1,22 @@
+﻿key,test,point,rate_used_pct,published,rebuilt,predicted,gap_pct
+bangladesh2020,after-tax cost of capital from its own loan terms,case 1,3.7,49.5,50.014,False,1.0384
+bangladesh2020,after-tax cost of capital from its own loan terms,case 2,3.7,47.5,47.6582,False,0.333
+bangladesh2020,after-tax cost of capital from its own loan terms,case 3,3.7,46.0,45.5794,False,-0.9143
+bangladesh2020,after-tax cost of capital from its own loan terms,case 4,3.7,43.7,43.7317,False,0.0725
+bangladesh2020,after-tax cost of capital from its own loan terms,case 5,3.7,63.7,63.394,False,-0.4803
+bangladesh2020,after-tax cost of capital from its own loan terms,case 6,3.7,61.6,61.0382,False,-0.9121
+bangladesh2020,after-tax cost of capital from its own loan terms,case 7,3.7,59.4,58.9594,False,-0.7417
+bangladesh2020,after-tax cost of capital from its own loan terms,case 8,3.7,57.5,57.1117,False,-0.6753
+bangladesh2020,after-tax cost of capital from its own loan terms,case 9,3.7,82.5,82.241,False,-0.3139
+bangladesh2026,capital and output of its deposited script,deterministic,5.0,73.33,73.3027,False,-0.0373
+bangladesh2026,"capital printed in the article, 5,800 per kW",its other printed base,5.0,64.07,64.0392,False,-0.0481
+bangladesh2022,one curve in the real rate,WACC 8%,1.8868,74.0,74.0414,False,0.0559
+bangladesh2022,one curve in the real rate,base,3.0755,93.6,93.5438,False,-0.06
+bangladesh2022,one curve in the real rate,WACC 12%,5.6604,148.1,148.1148,False,0.01
+bangladesh2022,one curve in the real rate,inflation 3%,6.0777,157.8,158.4001,True,0.3803
+bangladesh2022,one curve in the real rate,inflation 10%,-0.6727,43.8,44.3767,True,1.3168
+bangladesh2022,one curve in the printed rate,WACC 8%,8.0,74.0,73.2689,False,-0.988
+bangladesh2022,one curve in the printed rate,base,9.26,93.6,94.6247,False,1.0948
+bangladesh2022,one curve in the printed rate,WACC 12%,12.0,148.1,147.8064,False,-0.1982
+bangladesh2022,one curve in the printed rate,inflation 3%,9.26,157.8,94.6247,True,-40.035
+bangladesh2022,one curve in the printed rate,inflation 10%,9.26,43.8,94.6247,True,116.0382

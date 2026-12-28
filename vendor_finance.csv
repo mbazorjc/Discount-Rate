@@ -1,0 +1,8 @@
+﻿package,share,nominal_pct,years,cost,equivalent_rate_pct,blended_rate_pct,cost_if_blend_lasted_for_life,cost_owners_5pct,cost_owners_12pct
+No vendor loan,0.0,,,118.4749,10.0,10.0,118.4749,72.9852,141.6893
+"Russia, terms for Egypt",0.85,3.0,22.0,73.1088,5.0169,2.3333,56.3298,60.6932,77.8989
+"Russia, terms for Bangladesh",0.9,4.0,20.0,75.152,5.2927,2.7647,58.634,63.122,79.2821
+"China, terms for Pakistan",0.82,3.2827,12.0,82.4711,6.2243,2.8312,59.003,64.3691,89.5047
+"OECD rules, all of the cost eligible",0.85,5.99,22.0,84.2174,6.4354,4.825,71.7205,69.1973,89.6167
+"OECD rules, 60% of the cost eligible",0.51,5.99,22.0,97.9204,7.9757,6.895,88.13,70.7124,110.4457
+"Korea, share of cost in the UAE",0.1025,5.99,22.0,114.3439,9.6152,9.376,111.8287,72.5284,135.4099

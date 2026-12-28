@@ -1,0 +1,14 @@
+{
+  "title": "Data and code for: What does a printed discount rate mean? Checking levelized costs in nuclear studies for developing countries",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {"name": "Mbazor, Jeremiah Chinonso", "affiliation": "School of Energy and Power Engineering, Xi'an Jiaotong University, Xi'an 710049, Shaanxi, China; African University of Science and Technology, Km 10 Umaru Musa Yar'Adua Road, Galadimawa, Abuja 900107, Nigeria; Nigeria Atomic Energy Commission, 9 Kwame Nkrumah Crescent, Asokoro, Abuja 900231, Nigeria"},
+    {"name": "Lu, Chenyang", "affiliation": "School of Energy and Power Engineering, Xi'an Jiaotong University, Xi'an 710049, Shaanxi, China"}
+  ],
+  "description": "<p>Inputs with their places in the sources, Python scripts, results, and figures that rebuild the published levelized costs of 16 nuclear cost studies for low- and middle-income countries, solve each for the discount rate that its published cost implies, and compare it with the rate that the study prints. Code: MIT. Data, results, and figures: CC BY 4.0.</p>",
+  "keywords": ["levelized cost of electricity", "discount rate", "nuclear economics", "reproducibility", "cost of capital", "developing countries"],
+  "language": "eng"
+}

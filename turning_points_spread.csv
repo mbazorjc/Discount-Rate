@@ -1,0 +1,6 @@
+﻿key,main_sample,rival,stated_pct,tie_rate_pct,share_of_draws_with_no_tie_pct,tie_rate_low90,tie_rate_high90,tie_price,tie_price_low90,tie_price_high90,own_price,price_year
+mexico2004,True,"gas, first price",8.0,14.3553,0.0,9.9776,20.417,2095.9351,1630.0211,2576.0863,1300,2003
+uganda2022,True,geothermal,5.0,,100.0,,,731.7677,0.0,1739.1559,6183,2020
+uzbekistan2026,True,"gas, combined cycle",10.0,,92.7,,,859.4454,348.0506,1383.9618,4250,2026
+uzbekistan2026smr,False,"gas, combined cycle",7.0,,91.975,,,2488.2606,1607.2956,3394.9706,9090,2025
+china2015,False,coal,7.4,2.7041,0.45,0.8961,4.5179,1680.0629,1198.715,2176.5974,3500,2015

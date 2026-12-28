@@ -1,0 +1,26 @@
+﻿sample_or_reading,plain_outside,plain_comparable,finance_outside,finance_comparable,plain_half_holds,finance_half_holds
+MAIN: journal and conference papers,3,7,3,4,False,True
+"main, first run",4,7,3,4,False,True
+all 16 studies,3,10,3,4,True,True
+"all 16 studies, first run",4,10,3,4,False,True
+"journal papers only, no conference",3,6,3,4,False,True
+main plus the 2026 Uzbek small-reactor paper,3,8,3,4,False,True
+"main, line at 0.5 points",3,7,4,4,False,True
+"main, line at 1.5 points",3,7,3,4,False,True
+"main, line at 2 points",1,7,3,4,True,True
+"main, line at 3 points",1,7,2,4,True,False
+"main, no construction interest",6,7,3,4,False,True
+"main, year-end spending",3,7,3,4,False,True
+"main, even spending wherever build time is stated",3,7,3,4,False,True
+"main, net output 5% lower",3,7,3,4,False,True
+main without colombia2025,2,6,3,4,False,True
+main without indonesia2021,2,6,3,4,False,True
+main without indonesia2023,2,6,3,4,False,True
+main without mexico2004,3,6,3,4,False,True
+main without uganda2022,3,6,3,4,False,True
+main without uzbekistan2026,3,6,3,4,False,True
+main without vietnam2026,3,6,3,4,False,True
+main without bangladesh2020,3,7,2,3,False,True
+main without bangladesh2022,3,7,2,3,False,True
+main without bangladesh2026,3,7,3,3,False,True
+main without india2018,3,7,2,3,False,True
