@@ -4,7 +4,7 @@ title: "Data and code for: What does a printed discount rate mean? Checking leve
 type: software
 version: "1.0.0"
 date-released: "2026-12-27"  # change to the day of deposit
-license: [MIT, CC-BY-4.0]
+license: MIT
 authors:
   - family-names: "Mbazor"
     given-names: "Jeremiah Chinonso"
@@ -12,4 +12,10 @@ authors:
   - family-names: "Lu"
     given-names: "Chenyang"
     affiliation: "School of Energy and Power Engineering, Xi'an Jiaotong University, Xi'an 710049, Shaanxi, China"
-keywords: [levelized cost of electricity, discount rate, nuclear economics, reproducibility, cost of capital, developing countries]
+keywords:
+  - "levelized cost of electricity"
+  - "discount rate"
+  - "nuclear economics"
+  - "reproducibility"
+  - "cost of capital"
+  - "developing countries"
