@@ -1,0 +1,12 @@
+﻿key,gap_pct,grade_2pct,grade_5pct,grade_10pct,switch: no construction interest,switch: year-end spending,switch: net output 5% lower,switch: decommissioning in,switch: decommissioning out
+china2015,2.6721,reconcilable: year-end spending,reproduced,reproduced,10.0369,0.0021,6.6565,,
+colombia2025,83.0761,not reconciled,not reconciled,not reconciled,52.8656,76.0653,91.7905,,
+colombia2025b,0.7452,reproduced,reproduced,reproduced,,,4.4787,0.3218,
+indonesia2021,14.4275,not reconciled,not reconciled,not reconciled,30.5294,17.3451,11.1532,,17.2053
+indonesia2023,12.2722,not reconciled,not reconciled,not reconciled,22.9893,15.586,10.3058,,
+mexico2004,3.1124,reconcilable: net output 5% lower,reproduced,reproduced,12.234,5.9885,0.0344,,
+mongolia2026,0.0571,reproduced,reproduced,reproduced,15.0585,3.5098,4.2321,,0.2532
+uganda2022,0.0009,reproduced,reproduced,reproduced,,,3.6114,,
+uzbekistan2026,3.2911,reconcilable: year-end spending,reproduced,reproduced,17.7778,0.0384,8.1661,,
+uzbekistan2026smr,0.0214,reproduced,reproduced,reproduced,12.3476,2.5757,4.8671,,0.4199
+vietnam2026,0.0259,reproduced,reproduced,reproduced,27.157,3.0995,4.7766,,

@@ -1,6 +1,6 @@
 # What does a printed discount rate mean? Data and code
 
-Inputs, scripts, results, and figures for the technical note *What does a printed discount rate mean? Checking levelized costs in nuclear studies for developing countries*.
+Inputs, scripts, and results for the technical note *What does a printed discount rate mean? Checking levelized costs in nuclear studies for developing countries*.
 
 The scripts rebuild the published levelized costs of 16 nuclear cost studies from the inputs that the studies print. They solve each for the discount rate that its published cost implies, and compare that rate with the one it prints. The note's main sample is the 11 journal and conference papers. The other five (theses, preprints, self-deposited papers) are a check.
 
@@ -14,7 +14,9 @@ cd code
 python run_all.py
 ```
 
-It takes about ten seconds, needs no network, and writes every table to `results/` and all six figures to `figures/`.
+It takes about ten seconds, needs no network, and writes every table to `results/`. The scripts also run if all files sit in one folder.
+
+The code that draws the figures is available from the corresponding author on request: Jeremiah Chinonso Mbazor (jeresuccess-at-gmail-dot-com).
 
 ## What is here
 
@@ -30,17 +32,16 @@ It takes about ten seconds, needs no network, and writes every table to `results
 | | `rivals.py` | Rival plants, price index, price years |
 | | `model.py` | The cost formula, interest during construction, implied rate |
 | | `common.py` | Paths, study lists, shared tables |
-| | `01_rebuild_costs.py` to `08_figures.py` | The analysis, in order |
+| | `01_rebuild_costs.py` to `08_validation.py` | The analysis, in order |
 | | `test_model.py` | Tests against hand calculations and explicit cash flows |
-| `results/` | 23 CSV files | Written by the scripts |
-| `figures/` | Figures 1 to 6 | PNG and TIFF at 600 dpi, and PDF |
+| `results/` | 32 CSV files | Written by the scripts |
 
 ## Which result comes from where
 
 | In the note | File in `results/` | Script |
 |---|---|---|
 | Table 1: published costs only. Its inputs are in `code/inputs.py`. Table 3 and Figs. 2 and 4 | `rebuilt_costs.csv`, `implied_rates.csv`, `reproduction_grades.csv` | 01 |
-| Fig. 1 | `studies.csv` and `search_log.csv` in `data/` | 08 |
+| Fig. 1 | `studies.csv` and `search_log.csv` in `data/` | - |
 | First run | `rebuilt_costs_initial.csv` | 01 |
 | The 53 other printed costs, last column but one of Table 3 | `other_printed_costs.csv` (62 rows; nine belong to two studies outside the main sample) | 02 |
 | Four figure cells of Vietnam 2026 that disagree with its own text | `vietnam_conflicting_cells.csv` | 02 |
@@ -51,6 +52,7 @@ It takes about ten seconds, needs no network, and writes every table to `results
 | Turning points with inputs varied at random | `turning_points_spread.csv` | 05 |
 | Vendor loans, Fig. 6 | `vendor_finance.csv`, `vendor_finance_checks.csv` | 07 |
 | Bangladesh 2020 with its loan repaid on schedule | `bangladesh2020_loan_schedule.csv` | 07 |
+| Supplementary Material: equations, 5% line, turning points, decisions after results, Bangladesh 2026, vendor loans | the `validation_*.csv` files | 08 |
 | Not in the note | `rival_distance.csv`, `common_footing.csv`, `spread_shares.csv` | 05, 06 |
 
 ## Read before use
@@ -65,9 +67,7 @@ It takes about ten seconds, needs no network, and writes every table to `results
 - Some studies print one figure in two ways. Bangladesh 2020, for example, has 43.7 in one table and 43.8 in its abstract. `published_costs.csv` gives the value tested.
 - The papers were searched for and read, and the code written and run, with AI tools (Claude, Anthropic).
 - No text or figures of the studies are copied here beyond short factual entries. The studies' own licenses apply to the studies.
-- $\color{red} {\text{Reach out to the corresponding Author for the code to generate the figures and any questions you may have: Mbazor Jeremiah (jeresuccess-at-gmail-dot-com)}}$
-
 
 ## License and citation
 
-Code: MIT (`LICENSE`). Data, results, and figures: CC BY 4.0 (`LICENSE-DATA`). To cite, see `CITATION.cff`.
+Code: MIT (`LICENSE`). Data and results: CC BY 4.0 (`LICENSE-DATA`). To cite, see `CITATION.cff`.

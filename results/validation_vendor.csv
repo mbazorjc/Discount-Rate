@@ -1,0 +1,7 @@
+﻿package,model,from_ledger,plain_less_value_of_loan,value_of_loan_pct_of_draws,owners_real_return_pct,lender_return_pct,left_owing,dscr_first,dscr_last,llcr,equal_principal_half_yearly,one_point_dearer,two_points_dearer,price_for_first_year_cover_1_3,fee_5pct_of_loan
+"Russia, terms for Egypt",73.1088,73.1088,73.1088,65.5418,10.0,3.0,-0.0,1.1676,1.7697,1.4152,75.237,76.4814,80.1927,77.198,76.5697
+"Russia, terms for Bangladesh",75.152,75.152,75.152,59.1128,10.0,4.0,0.0,0.9601,1.3986,1.1368,77.5974,79.0096,83.2249,88.6458,78.8164
+"China, terms for Pakistan",82.4711,82.4711,82.4711,53.919,10.0,3.2827,0.0,0.9273,1.1529,1.0285,83.9269,85.4629,88.6867,100.7316,85.8098
+"OECD rules, all of the cost eligible",84.2174,84.2174,84.2174,49.4929,10.0,5.99,0.0,1.042,1.5793,1.2353,86.9714,88.654,93.4807,95.9001,87.6783
+"OECD rules, 60% of the cost eligible",97.9204,97.9204,97.9204,49.4929,10.0,5.99,0.0,2.241,3.3967,2.6568,99.5728,100.5824,103.4784,72.3573,99.9969
+"Korea, share of cost in the UAE",114.3439,114.3439,114.3439,49.4929,10.0,5.99,0.0,14.1587,21.4599,16.7855,114.676,114.8789,115.4609,44.1406,114.7612

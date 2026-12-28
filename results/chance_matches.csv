@@ -1,0 +1,7 @@
+﻿sample,tolerance_pct,reproduced,plain,chance_pct,chance_with_finance_pct
+main,2.0,2,7,3.1746,2.2952
+main,5.0,4,7,4.5855,4.9944
+main,10.0,4,7,7.2751,11.3075
+all 16,2.0,5,11,4.0067,3.4594
+all 16,5.0,8,11,4.7138,5.0206
+all 16,10.0,8,11,5.9764,8.4234

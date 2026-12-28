@@ -1,0 +1,63 @@
+﻿key,point,published,rebuilt,used_to_choose,gap_pct
+uganda2022,"small, capital +20%",83.28,86.2954,no,3.6208
+uganda2022,"small, rate 8%",99.9,99.9445,no,0.0446
+uganda2022,"small, life 48",79.96,79.9623,no,0.0029
+uganda2022,"large, capital +20%",87.85,87.8541,no,0.0046
+uganda2022,"large, rate 8%",101.18,101.1743,no,-0.0057
+uganda2022,"large, life 48",81.67,81.6736,no,0.0044
+uganda2022,"large, base",79.77,79.7677,no,-0.0029
+uzbekistan2026,rate 4%,65.9,66.0757,no,0.2667
+china2015,rate +25%,67.66,70.058,no,3.5442
+china2015,rate -25%,45.44,46.2701,no,1.8268
+china2015,availability -25%,69.62,71.6148,no,2.8653
+china2015,capital +25%,66.21,68.0827,yes,2.8284
+china2015,capital -25%,45.77,46.8896,yes,2.4461
+china2015,O&M +25%,59.77,61.2611,yes,2.4948
+china2015,O&M -25%,52.22,53.7111,yes,2.8555
+mongolia2026,rate 6%,170.0,169.8429,no,-0.0924
+mongolia2026,rate 8.4%,219.0,218.4426,no,-0.2545
+mexico2004,"ABWR, 5%",22.66,22.1998,no,-2.0309
+mexico2004,"ABWR, 10%",33.69,32.6533,no,-3.077
+mexico2004,"AP600, 5%",23.9,23.7779,no,-0.5108
+mexico2004,"AP600, 8%",30.48,30.2311,yes,-0.8167
+mexico2004,"AP600, 10%",35.21,35.1715,no,-0.1094
+mexico2004,"EPR, 5%",21.77,21.4831,no,-1.3177
+mexico2004,"EPR, 8%",27.59,27.2133,yes,-1.3654
+mexico2004,"EPR, 10%",31.93,31.7524,no,-0.5561
+mexico2004,"ACR, 5%",20.06,19.6328,no,-2.1296
+mexico2004,"ACR, 8%",24.48,23.9711,yes,-2.079
+mexico2004,"ACR, 10%",27.66,27.2923,no,-1.3292
+vietnam2026,rate 6%,105.9,105.9057,no,0.0054
+vietnam2026,rate 12%,210.9,210.9043,no,0.002
+vietnam2026,"5,000 per kW",123.1,123.0569,no,-0.035
+vietnam2026,"15,000 per kW",311.9,311.8527,no,-0.0152
+vietnam2026,6-year build,156.6,156.6127,no,0.0081
+vietnam2026,12-year build,202.9,202.9471,no,0.0232
+vietnam2026,availability 85%,181.2,181.2249,no,0.0138
+vietnam2026,availability 93%,166.9,166.914,no,0.0084
+vietnam2026,fixed O&M 88,167.5,167.496,no,-0.0024
+vietnam2026,fixed O&M 132,173.0,173.0156,no,0.009
+vietnam2026,variable O&M 2.64,170.7,170.6958,no,-0.0024
+vietnam2026,variable O&M 1.76,169.8,169.8158,no,0.0093
+vietnam2026,fuel 11.51,169.1,169.1058,no,0.0034
+vietnam2026,fuel 13.93,171.5,171.5258,no,0.0151
+vietnam2026,uniform mid-year spending,171.7,171.6772,no,-0.0133
+vietnam2026,all capital prepaid,233.1,233.1417,no,0.0179
+vietnam2026,2040 inputs,129.2,129.1794,no,-0.016
+vietnam2026,2050 inputs,103.1,103.1451,no,0.0437
+vietnam2026,"5,000 at 6%",80.2,80.1568,no,-0.0539
+vietnam2026,"5,000 at 8%",99.8,99.7683,no,-0.0318
+vietnam2026,"5,000 at 12%",156.2,150.1559,no,-3.8695
+vietnam2026,"7,500 at 8%",135.3,135.3229,no,0.0169
+vietnam2026,"10,000 at 6%",131.7,131.6546,no,-0.0345
+vietnam2026,"10,000 at 8%",178.9,170.8775,no,-4.4843
+vietnam2026,"10,000 at 10%",227.5,217.4548,no,-4.4155
+vietnam2026,"10,000 at 12%",272.3,271.6528,no,-0.2377
+vietnam2026,"15,000 at 6%",183.2,183.1524,no,-0.026
+vietnam2026,"15,000 at 8%",242.1,241.9868,no,-0.0468
+vietnam2026,"15,000 at 12%",393.1,393.1497,no,0.0126
+vietnam2026,improved delivery,127.0,126.9736,no,-0.0208
+vietnam2026,upper-corner stress,534.5,534.4716,no,-0.0053
+vietnam2026,adder 500,179.7,179.6956,no,-0.0024
+vietnam2026,"adder 1,000",189.1,189.1354,no,0.0187
+vietnam2026,"adder 2,000",208.0,208.015,no,0.0072

@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use these data or this code, please cite them as below."
 title: "Data and code for: What does a printed discount rate mean? Checking levelized costs in nuclear studies for developing countries"
 type: software
-version: "1.0.0"
-date-released: "2026-12-27"  # change to the day of deposit
+version: "1.2"
+date-released: "2026-12-28"  # change to the day of deposit
 license: MIT
 authors:
   - family-names: "Mbazor"
@@ -12,10 +12,4 @@ authors:
   - family-names: "Lu"
     given-names: "Chenyang"
     affiliation: "School of Energy and Power Engineering, Xi'an Jiaotong University, Xi'an 710049, Shaanxi, China"
-keywords:
-  - "levelized cost of electricity"
-  - "discount rate"
-  - "nuclear economics"
-  - "reproducibility"
-  - "cost of capital"
-  - "developing countries"
+keywords: [levelized cost of electricity, discount rate, nuclear economics, reproducibility, cost of capital, developing countries]

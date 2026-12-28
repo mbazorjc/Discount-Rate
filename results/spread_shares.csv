@@ -1,0 +1,11 @@
+﻿sample,input,share_pct,low90,high90
+all plain studies,capital,73.1441,60.3634,80.8677
+all plain studies,rate,0.953,-12.6996,17.1596
+all plain studies,schedule,0.3052,-5.2648,9.7674
+all plain studies,operating,26.9629,10.8695,45.2556
+all plain studies,output,-1.3652,-4.1832,1.8512
+main sample,capital,63.7544,20.2282,84.8897
+main sample,rate,17.6404,0.0231,72.2553
+main sample,schedule,6.7917,-3.9458,29.6975
+main sample,operating,14.5648,-23.3997,26.9426
+main sample,output,-2.7513,-6.1647,0.956

@@ -1,0 +1,31 @@
+﻿key,case,corner,shares_add_to,npv_over_investment_ppb,rises_with_rate_0_to_100pct,implied_rate_error_points
+colombia2025,"base, median",life 40,1.0,-0.0,True,0.0
+colombia2025,"base, median",life 60,1.0,-0.0,True,0.0
+indonesia2021,China,,1.0,-0.0,True,0.0
+indonesia2021,Korea,,1.0,-0.0,True,0.0
+indonesia2021,Japan,,1.0,-0.0,True,0.0
+indonesia2023,CAREM-25 5%,,1.0,-0.0,True,0.0
+indonesia2023,CAREM-25 7%,,1.0,-0.0,True,0.0
+indonesia2023,CAREM-25 10%,,1.0,-0.0,True,0.0
+indonesia2023,KLT-40S 5%,,1.0,-0.0,True,0.0
+indonesia2023,KLT-40S 7%,,1.0,-0.0,True,0.0
+indonesia2023,KLT-40S 10%,,1.0,-0.0,True,0.0
+indonesia2023,HTR-PM 5%,,1.0,-0.0,True,0.0
+indonesia2023,HTR-PM 7%,,1.0,-0.0,True,0.0
+indonesia2023,HTR-PM 10%,,1.0,-0.0,True,0.0
+mexico2004,ABWR 8%,,1.0012,-0.0,True,0.0
+uganda2022,small reactor,,1.0,-0.0,True,0.0
+uzbekistan2026,VVER-1000,,1.0,-0.0,True,0.0
+vietnam2026,small reactor 2030,,1.0,0.0,True,0.0
+bangladesh2020,case 1,,1.0,-0.0,True,0.0
+bangladesh2020,case 2,,1.0,-0.0,True,0.0
+bangladesh2020,case 3,,1.0,-0.0,True,0.0
+bangladesh2020,case 4,,1.0,-0.0,True,0.0
+bangladesh2020,case 5,,1.0,-0.0,True,0.0
+bangladesh2020,case 6,,1.0,-0.0,True,0.0
+bangladesh2020,case 7,,1.0,-0.0,True,0.0
+bangladesh2020,case 8,,1.0,-0.0,True,0.0
+bangladesh2020,case 9,,1.0,-0.0,True,0.0
+bangladesh2022,base,,1.0,-0.0,True,0.0
+bangladesh2026,deterministic,,1.0,-0.0,True,0.0
+india2018,"light water, once through",,1.0,-0.0,True,0.0

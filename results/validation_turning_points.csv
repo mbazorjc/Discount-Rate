@@ -1,0 +1,5 @@
+﻿key,reading,ratio_at_zero,smallest_ratio,rate_of_smallest_pct,sign_changes,turning_rate_pct,band_low_pct,band_high_pct,both_off_low_pct,both_off_high_pct,own_rate_pct,turning_price,price_band_low,price_band_high,own_price
+mexico2004,,0.4573,0.4573,0.0,1,14.3553,13.1748,15.5483,12.1141,16.8854,8.0,2095.9351,1948.4519,2243.4182,1300
+uzbekistan2026,,1.2095,1.2095,0.0,0,,,,,,10.0,859.4454,719.8074,999.0834,4250
+uganda2022,fuel as its formula uses it,1.637,1.637,0.0,0,,,,,,5.0,731.7677,422.2295,1041.306,6183
+uganda2022,fuel as its table labels it,1.1606,1.1606,0.0,0,,,,,,5.0,2888.0261,2578.4879,3197.5644,6183

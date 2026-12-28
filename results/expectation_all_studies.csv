@@ -1,0 +1,15 @@
+﻿sample_or_reading,plain_outside,plain_comparable,finance_outside,finance_comparable,plain_half_holds,finance_half_holds
+all studies,3,10,3,4,True,True
+first run,4,10,3,4,False,True
+line at 0.5 points,3,10,4,4,True,True
+line at 2 points,1,10,3,4,True,True
+no construction interest anywhere,8,10,4,5,False,True
+even spending wherever build time is stated,3,10,3,4,True,True
+only rates called real,0,5,3,4,True,True
+Mexico 2004: printed formula in place of printed components,4,10,3,4,False,True
+Uganda 2022: fuel as labelled,4,10,3,4,False,True
+Indonesia 2023: decommissioning at 10 per MWh,2,10,3,4,True,True
+Indonesia 2021: 5% own use taken off output,3,10,3,4,True,True
+Indonesia 2021: waste added,3,10,3,4,True,True
+Bangladesh 2022: no construction interest,3,10,2,4,True,False
+"Bangladesh 2026: 12.65 billion over 2,400 MW",3,10,4,4,True,True

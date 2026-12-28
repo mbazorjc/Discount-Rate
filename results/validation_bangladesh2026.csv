@@ -1,0 +1,5 @@
+﻿capital_base,capital_per_kw,printed_cost,rebuilt_at_5pct,gap_pct,implied_rate_pct,capital_part,other_parts
+"5,800 US$/kW, printed in the article",5800.0,64.07,64.0392,-0.0481,5.0033,46.3895,17.6497
+"5,800 US$/kW, printed in the article",5800.0,73.33,64.0392,-12.6699,5.9465,46.3895,17.6497
+"12.65 billion US$ over 1,818 MW, in the deposited script",6958.1958,64.07,73.3027,14.4103,4.1359,55.653,17.6497
+"12.65 billion US$ over 1,818 MW, in the deposited script",6958.1958,73.33,73.3027,-0.0373,5.0024,55.653,17.6497

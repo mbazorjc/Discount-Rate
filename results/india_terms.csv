@@ -1,0 +1,12 @@
+﻿term,usd_per_mwh,share_of_139_3_pct
+"capital cost, all terms that scale with it",89.5714,64.3011
+return on equity,31.8494,22.8639
+cost of debt,11.8571,8.5119
+plant O&M,17.1417,12.3056
+fuel,7.0652,5.0719
+equity and debt rows together,43.7065,31.3758
+capital row less the equity and debt rows,45.8649,32.9253
+"for comparison: annuity on 3,000 per kW at 10.19%, no construction interest",41.1775,
+"for comparison: annuity on 3,000 per kW at 10.19%, with construction interest",52.9989,
+"for comparison: annuity on 3,183 per kW at 10.19%, no construction interest",43.6852,
+"for comparison: annuity on 3,183 per kW at 10.19%, with construction interest",56.2266,

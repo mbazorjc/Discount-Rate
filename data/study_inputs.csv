@@ -1,0 +1,321 @@
+﻿key,input,value,unit,status,real_or_nominal,price_year,currency,where_in_source
+bangladesh2020,capital_cost,12650000000.0,"USD total investment (foreign 11.38, local 1.27 billion)",stated number,,not stated,USD (local part in BDT),sec 4.2.2.1
+bangladesh2020,construction_time,6,years,stated number,,not stated,USD (local part in BDT),Table 1; sec 4.2.1
+bangladesh2020,discount_rate,10,%,stated number,not stated,not stated,USD (local part in BDT),Table 1; sec 4.2.2.5
+bangladesh2020,capacity_factor,"{""cases 1 and 5"": 75, ""cases 2 and 6"": 80, ""cases 3 and 7"": 85, ""cases 4 and 8"": 90, ""case 9"": 50}",%,stated number,,not stated,USD (local part in BDT),Table 1
+bangladesh2020,economic_life,60,years,stated number,,not stated,USD (local part in BDT),Table 1
+bangladesh2020,om_fixed,null,,combined,,not stated,USD (local part in BDT),
+bangladesh2020,om_variable,"{""low (cases 1-4)"": 7.82, ""high (cases 5-9)"": 14.5}","USD/MWh, total O&M (no fixed/variable split)",combined,,not stated,USD (local part in BDT),Table 1; sec 4.2.2.2
+bangladesh2020,fuel,"{""low (cases 1-4)"": 4.5, ""high (cases 5-9)"": 11.2}",USD/MWh,stated number,,not stated,USD (local part in BDT),Table 1; sec 4.2.2.3
+bangladesh2020,decommissioning,1000000000.0,"USD fund, starting from 2030",stated number,,not stated,USD (local part in BDT),Table 1; sec 4.2.2.4
+bangladesh2020,waste,null,,combined,,not stated,USD (local part in BDT),sec 3.4
+bangladesh2020,first_core,"""contract includes the first few years of fresh fuel""",-,not stated,,not stated,USD (local part in BDT),sec 1
+bangladesh2020,contingency,null,,not stated,,not stated,USD (local part in BDT),
+bangladesh2020,owners_cost,null,,not stated,,not stated,USD (local part in BDT),
+bangladesh2020,idc_method,null,,not stated,,not stated,USD (local part in BDT),
+bangladesh2020,tax,25,%,stated number,,not stated,USD (local part in BDT),Table 1
+bangladesh2020,inflation,"{""USD"": 2, ""BDT"": 6}",% a year,stated number,,not stated,USD (local part in BDT),Table 1; sec 4.2.2.1
+bangladesh2020,debt_share,90,%,stated number,,not stated,USD (local part in BDT),sec 4.2.2.1
+bangladesh2020,cost_of_debt,4,%,stated number,,not stated,USD (local part in BDT),Table 1
+bangladesh2020,cost_of_equity,null,,not stated,,not stated,USD (local part in BDT),
+bangladesh2020,spending_profile,null,,not stated,,not stated,USD (local part in BDT),
+bangladesh2020,depreciation,60,"years, linear",stated number,,not stated,USD (local part in BDT),Table 1
+bangladesh2020,degradation,null,,not stated,,not stated,USD (local part in BDT),
+bangladesh2022,capital_cost,5271,USD/kW overnight,stated number,,2010,USD,Table 4 [4]
+bangladesh2022,construction_time,7,years,stated number,,2010,USD,model section
+bangladesh2022,discount_rate,9.26,"% WACC, after tax",stated number,not stated,2010,USD,Table 4 [19]
+bangladesh2022,capacity_factor,85,%,stated number,,2010,USD,Table 4 [2]
+bangladesh2022,economic_life,60,years,stated number,,2010,USD,model section
+bangladesh2022,om_fixed,91.45,USD/kW/year,stated number,,2010,USD,Table 4 [7]
+bangladesh2022,om_variable,0.69,mills/kWh,stated number,,2010,USD,Table 4 [8]
+bangladesh2022,fuel,0.68,USD/MMBtu,stated number,,2010,USD,Table 4 [9]
+bangladesh2022,decommissioning,527,million USD,stated number,,2010,USD,Table 4 [11]
+bangladesh2022,waste,0.001,USD/kWh,stated number,,2010,USD,Table 4 [10]
+bangladesh2022,first_core,"""said to be part of overnight cost""",-,combined,,2010,USD,overnight-cost section
+bangladesh2022,contingency,null,,not stated,,2010,USD,
+bangladesh2022,owners_cost,187.5,"million USD ""external cost"" (setup), spread over 7 years",stated number,,2010,USD,external-cost section
+bangladesh2022,idc_method,2108.4,printed as USD/kW/year,stated number,,2010,USD,Table 4 [5]
+bangladesh2022,incremental_capital,51.71,USD/kW/year,stated number,,2010,USD,Table 4 [6]
+bangladesh2022,tax,37.5,%,stated number,,2010,USD,Table 4 [15]
+bangladesh2022,inflation,6.0,% a year,stated number,,2010,USD,Table 4 [12]
+bangladesh2022,escalation,"{""O&M real"": 1.0, ""fuel real"": 0.5}",% a year,stated number,,2010,USD,"Table 4 [13], [14]"
+bangladesh2022,debt_share,90,%,stated number,,2010,USD,Table 4 [16]
+bangladesh2022,cost_of_debt,12.9,%,stated number,,2010,USD,Table 4 [17]
+bangladesh2022,cost_of_equity,20,%,stated number,,2010,USD,Table 4 [18]
+bangladesh2022,spending_profile,"{""Year 7"": 0, ""Year 6"": 6, ""Year 5"": 10, ""Year 4"": 20, ""Year 3"": 20, ""Year 2"": 25, ""Year 1"": 10, ""Year 0"": 9}","% of overnight cost, as printed",stated number,,2010,USD,Table 4 [20]
+bangladesh2022,depreciation,"""3.28% a year for 10 years, then the rest of 90% evenly to year 60; 10% salvage""",-,stated number,,2010,USD,depreciation section; Table 4 [21]
+bangladesh2022,degradation,null,,not stated,,2010,USD,
+bangladesh2026,capital_cost,"{""min"": 5200, ""mode"": 5800, ""max"": 6500}","USD/kW overnight (OCC), triangular",stated range,,not stated,USD,Table 2; Appendix A
+bangladesh2026,construction_time,8,years,stated number,,not stated,USD,Table 3
+bangladesh2026,discount_rate,"{""min"": 3, ""max"": 7}","%, uniform (Monte Carlo)",stated range,not stated,not stated,USD,Table 2; Appendix A
+bangladesh2026,capacity_factor,"{""min"": 0.85, ""mode"": 0.9, ""max"": 0.92}","fraction, Beta-PERT",stated range,,not stated,USD,Table 2
+bangladesh2026,economic_life,60,years,stated number,,not stated,USD,Table 3
+bangladesh2026,om_fixed,"{""min"": 0.0065, ""mode"": 0.0081, ""max"": 0.0145}",USD/kWh,stated range,,not stated,USD,Table 2
+bangladesh2026,om_variable,"{""min"": 0.00095, ""mode"": 0.0011, ""max"": 0.0014}",USD/kWh,stated range,,not stated,USD,Table 2
+bangladesh2026,fuel,"{""min"": 0.0045, ""mode"": 0.006, ""max"": 0.0075}",USD/kWh,stated range,,not stated,USD,Table 2
+bangladesh2026,decommissioning,"{""min"": 468, ""mode"": 696, ""max"": 975}",USD/kW,stated range,,not stated,USD,Table 2 and note a
+bangladesh2026,waste,"{""interim_storage"": [0.2, 0.4, 0.6], ""HLW_ILW_LLW"": [0.4, 0.8, 1.2], ""final_disposal"": [0.5, 1.0, 1.5]}","USD/MWh, min/mode/max",stated range,,not stated,USD,Table 2
+bangladesh2026,first_core,null,,not stated,,not stated,USD,
+bangladesh2026,contingency,null,,not stated,,not stated,USD,
+bangladesh2026,owners_cost,null,,not stated,,not stated,USD,
+bangladesh2026,idc_method,null,,not stated,,not stated,USD,Eq 1
+bangladesh2026,tax,null,,not stated,,not stated,USD,
+bangladesh2026,inflation,null,,not stated,,not stated,USD,sec 2.2
+bangladesh2026,debt_share,90,%,stated number,,not stated,USD,sec 1; sec 4.6
+bangladesh2026,cost_of_debt,4,%,stated number,,not stated,USD,Table 3
+bangladesh2026,cost_of_equity,null,,not stated,,not stated,USD,
+bangladesh2026,spending_profile,"""split over 8 years; equal shares not stated in the paper""",-,not stated,,not stated,USD,Table 3
+bangladesh2026,degradation,null,,not stated,,not stated,USD,
+cameroon2026,capital_cost,5027.96,EUR/kW overnight,stated number,,"costs given in 2015 USD, converted to EUR; price year of the LCOE not stated",EUR,"Table 1, p 13"
+cameroon2026,construction_time,null,years,not stated,,"costs given in 2015 USD, converted to EUR; price year of the LCOE not stated",EUR,-
+cameroon2026,discount_rate,15,%,stated number,not stated,"costs given in 2015 USD, converted to EUR; price year of the LCOE not stated",EUR,"baseline table, p 19"
+cameroon2026,capacity_factor,90,%,stated number,,"costs given in 2015 USD, converted to EUR; price year of the LCOE not stated",EUR,"Table 1, p 13"
+cameroon2026,economic_life,60,years,stated number,,"costs given in 2015 USD, converted to EUR; price year of the LCOE not stated",EUR,"sec 2.3, p 12"
+cameroon2026,om_fixed,null,,combined,,"costs given in 2015 USD, converted to EUR; price year of the LCOE not stated",EUR,
+cameroon2026,om_variable,16.5757,"EUR/MWh, total O&M, waste and regulator fees included",combined,,"costs given in 2015 USD, converted to EUR; price year of the LCOE not stated",EUR,"Table 1, p 13; p 12"
+cameroon2026,fuel,8.37994,"EUR/MWh, fuel and refuelling",stated number,,"costs given in 2015 USD, converted to EUR; price year of the LCOE not stated",EUR,"Table 1, p 13; p 12"
+cameroon2026,decommissioning,2.04976,printed as EUR/year,stated number,,"costs given in 2015 USD, converted to EUR; price year of the LCOE not stated",EUR,"Table 1, p 13"
+cameroon2026,waste,null,,combined,,"costs given in 2015 USD, converted to EUR; price year of the LCOE not stated",EUR,p 12
+cameroon2026,first_core,null,,not stated,,"costs given in 2015 USD, converted to EUR; price year of the LCOE not stated",EUR,
+cameroon2026,contingency,null,,not stated,,"costs given in 2015 USD, converted to EUR; price year of the LCOE not stated",EUR,
+cameroon2026,owners_cost,null,,not stated,,"costs given in 2015 USD, converted to EUR; price year of the LCOE not stated",EUR,
+cameroon2026,idc_method,342.71,"million EUR, on debt",stated number,,"costs given in 2015 USD, converted to EUR; price year of the LCOE not stated",EUR,"baseline table, p 19; pp 14-15"
+cameroon2026,tax,19.25,%,stated number,,"costs given in 2015 USD, converted to EUR; price year of the LCOE not stated",EUR,"sec 2.3, p 12"
+cameroon2026,inflation,null,,not stated,,"costs given in 2015 USD, converted to EUR; price year of the LCOE not stated",EUR,p 14
+cameroon2026,debt_share,70,%,stated number,,"costs given in 2015 USD, converted to EUR; price year of the LCOE not stated",EUR,"baseline table, p 19"
+cameroon2026,cost_of_debt,null,,not stated,,"costs given in 2015 USD, converted to EUR; price year of the LCOE not stated",EUR,
+cameroon2026,cost_of_equity,null,,not stated,,"costs given in 2015 USD, converted to EUR; price year of the LCOE not stated",EUR,
+cameroon2026,spending_profile,null,,not stated,,"costs given in 2015 USD, converted to EUR; price year of the LCOE not stated",EUR,p 15
+cameroon2026,degradation,null,,not stated,,"costs given in 2015 USD, converted to EUR; price year of the LCOE not stated",EUR,
+china2015,capital_cost,3.5,"million USD(2015)/MW, total overnight cost",stated number,,2015,USD,"Table 9, p. 37"
+china2015,construction_time,5,years,stated number,,2015,USD,"Table 20, p. 43"
+china2015,discount_rate,7.4,"% WACC, pre-tax",stated number,nominal,2015,USD,"Table 6, p. 33"
+china2015,capacity_factor,85,"% availability, with ""capacity factor"" set at 100%",stated number,,2015,USD,"Table 17, p. 41"
+china2015,economic_life,60,years,stated number,,2015,USD,p. 42; Table 20
+china2015,om_fixed,0,thousand USD/MW,stated number,,2015,USD,"Table 19, p. 42"
+china2015,om_variable,15.1,USD/MWh,stated number,,2015,USD,"Table 19, p. 42"
+china2015,fuel,8,"USD/MWh in 2015; 12 in 2025, extended to 2035",stated number,,2015,USD,"Table 18, p. 42"
+china2015,fuel_efficiency,33,% net,stated number,,2015,USD,"Table 20, p. 43"
+china2015,decommissioning,null,,not stated,,2015,USD,
+china2015,owners_cost,null,,combined,,2015,USD,
+china2015,contingency,null,,combined,,2015,USD,
+china2015,idc_method,null,,not stated,,2015,USD,
+china2015,tax,null,,not stated,,2015,USD,
+china2015,debt_share,80,%,stated number,,2015,USD,"Table 6, p. 33"
+china2015,cost_of_debt,6.73,%,stated number,,2015,USD,"Table 6, p. 33"
+china2015,cost_of_equity,10,%,stated number,,2015,USD,"Table 6, p. 33"
+china2015,learning_rate,1,% global and local; 5% global and 95% local content,stated number,,2015,USD,"Table 15, p. 40"
+china2015,spending_profile,null,,not stated,,2015,USD,
+colombia2025,capital_cost,"{""BOAK_2024"": [5500, 8000, 10000], ""OCC_2050"": [2000, 4000, 6250]}","USD/kWe, overnight; advanced/moderate/conservative, triangular. 2038 value = 70% of the 2024 value + 30% of the 2050 value",stated range,,not stated,USD,Table 1; p. 27
+colombia2025,construction_time,"[43, 55, 71]","months, triangular",stated range,,not stated,USD,Tables 1-2
+colombia2025,discount_rate,10.4,"% (WACC, held constant)",stated number,not stated,not stated,USD,p. 26; p. 28
+colombia2025,capacity_factor,0.93,"fraction, fixed; optimistic 0.95, pessimistic 0.90",stated number,,not stated,USD,Table 1; p. 29
+colombia2025,economic_life,null,,not stated,,not stated,USD,p. 25 defines n as 'expected lifetime of the system or power station'; no number in Tables 1-2 or pp. 24-31
+colombia2025,om_fixed,"[118, 136, 216]","USD/kW-year, normal distribution (mean and spread not printed)",stated range,,not stated,USD,Tables 1-2
+colombia2025,om_variable,"[2.2, 2.6, 2.8]","USD/MWh, normal distribution (mean and spread not printed)",stated range,,not stated,USD,Tables 1-2
+colombia2025,fuel,"[10.0, 11.0, 12.1]","USD/MWh, uniform",stated range,,not stated,USD,Tables 1-2
+colombia2025,tax,35,"% corporate income tax, in the WACC",stated number,,not stated,USD,p. 26
+colombia2025,debt_share,70,%,stated number,,not stated,USD,p. 26
+colombia2025,cost_of_debt,10,%,stated number,,not stated,USD,p. 26
+colombia2025,cost_of_equity,10.4,"% (risk-free 2%, beta 1.2, premium 7%)",stated number,,not stated,USD,p. 26
+colombia2025,idc_method,null,,not stated,,not stated,USD,overnight cost excludes financial interest; no method for construction interest printed
+colombia2025,spending_profile,null,,not stated,,not stated,USD,formula sums I_t by year; yearly shares not printed
+colombia2025b,capital_cost,3139.93,"million USD(2024), total",stated number,,2024,USD,"Table 6.5, p 95"
+colombia2025b,capital_cost_parts,null,million USD(2024),,,2024,USD,"Table 6.5, p 95"
+colombia2025b,construction_time,null,,not stated,,2024,USD,
+colombia2025b,discount_rate,4.75,%,stated number,real,2024,USD,p 109
+colombia2025b,capacity_factor,92.75,%,stated number,,2024,USD,abstract; p 101
+colombia2025b,economic_life,40,years,stated number,,2024,USD,p 109
+colombia2025b,om_fixed,129.43,million USD(2024) a year,combined,,2024,USD,"Table 6.8, p 100"
+colombia2025b,om_variable,null,,combined,,2024,USD,
+colombia2025b,fuel,"[78.06, 83.88]",million USD(2024) a year,stated number,,2024,USD,"Table 6.9, p 101; Table 6.10, p 102"
+colombia2025b,decommissioning,187.74,million USD(2024),stated number,,2024,USD,"Table 6.11, p 103"
+colombia2025b,waste,"[6.77, 2.92]","million USD(2024) a year, spent-fuel disposal inside the fuel total",stated number,,2024,USD,Tables 6.9 and 6.10
+colombia2025b,contingency,20,% of direct cost (text); 523.32 million USD (table),stated number,,2024,USD,p 95
+colombia2025b,owners_cost,8.8,% of direct cost,stated number,,2024,USD,"Table 6.4, p 94"
+colombia2025b,idc_method,null,,not stated,,2024,USD,
+colombia2025b,tax,null,,combined,,2024,USD,
+colombia2025b,inflation,3,% a year,stated number,,2024,USD,p 114
+colombia2025b,debt_share,null,,not stated,,2024,USD,
+colombia2025b,cost_of_debt,null,,not stated,,2024,USD,
+colombia2025b,cost_of_equity,null,,not stated,,2024,USD,
+colombia2025b,spending_profile,"""all in year 0""",,stated number,,2024,USD,p 109
+colombia2025b,degradation,null,,not stated,,2024,USD,
+india2018,capital_cost,3000,"USD/kW, overnight, 2008 prices",stated number,,2010,USD,p. 58; Table 3
+india2018,construction_time,5,years,stated number,,2010,USD,p. 56
+india2018,discount_rate,10.19,%,stated number,not stated,2010,USD,p. 59; Table 3
+india2018,capacity_factor,85,%,stated number,,2010,USD,p. 59; Table 3
+india2018,economic_life,60,years,stated number,,2010,USD,p. 56; Table 3
+india2018,om_fixed,0.85,US cents/kWh,combined,,2010,USD,Table 3
+india2018,om_variable,null,,combined,,2010,USD,
+india2018,fuel,0.65,"US cents/kWh, once-through",stated number,,2010,USD,Table 3
+india2018,decommissioning,339.84,USD/kW,stated number,,2010,USD,Table 3
+india2018,reprocessing,968.01,"USD/kW capital, plus 0.11 cents/kWh O&M (twice-through only)",stated number,,2010,USD,Table 3
+india2018,contingency,null,,combined,,2010,USD,"note 5, p. 63"
+india2018,insurance,1,% of total investment,stated number,,2010,USD,p. 60
+india2018,idc_method,324.05,"million USD total, at 8%",stated number,,2010,USD,p. 59; Table 3
+india2018,tax,33.99,%,stated number,,2010,USD,p. 59; Table 1
+india2018,inflation,3,%/yr,stated number,,2010,USD,p. 60
+india2018,debt_share,70,%,stated number,,2010,USD,p. 59; Table 3
+india2018,cost_of_debt,8,%,stated number,,2010,USD,p. 59
+india2018,cost_of_equity,23.48,% pre-tax,stated number,,2010,USD,p. 59
+india2018,spending_profile,"[10, 25, 30, 25, 10]",% per year,stated number,,2010,USD,Table 3
+india2018,depreciation,5.28,"%/yr straight line for 12 years, then remaining value over remaining life",stated number,,2010,USD,p. 59
+indonesia2021,capital_cost,"""2021 / 3883 / 1087""",USD/kW,stated number,,not stated (parameters sourced to OECD 2015),USD,"Table 2, p. 46"
+indonesia2021,construction_time,"""6 / 6 / 6""",years,stated number,,not stated (parameters sourced to OECD 2015),USD,"Table 2, p. 46"
+indonesia2021,discount_rate,10,%,stated number,not stated,not stated (parameters sourced to OECD 2015),USD,"p. 44; Table 2, p. 46"
+indonesia2021,capacity_factor,90,%,stated number,,not stated (parameters sourced to OECD 2015),USD,"Table 2, p. 46"
+indonesia2021,economic_life,60,years,stated number,,not stated (parameters sourced to OECD 2015),USD,"Table 2, p. 46"
+indonesia2021,om_fixed,null,,combined,,not stated (parameters sourced to OECD 2015),USD,"Table 2, p. 46"
+indonesia2021,om_variable,null,,combined,,not stated (parameters sourced to OECD 2015),USD,"Table 2, p. 46"
+indonesia2021,om_total,"""0.965 / 0.65 / 0.274""",cent USD/kWh,combined,,not stated (parameters sourced to OECD 2015),USD,"Table 2, p. 46"
+indonesia2021,fuel,0.467,cent USD/kWh,stated number,,not stated (parameters sourced to OECD 2015),USD,"Table 2, p. 46"
+indonesia2021,decommissioning,0.1,cent USD/kWh,stated number,,not stated (parameters sourced to OECD 2015),USD,"p. 46; Table 2, p. 46"
+indonesia2021,waste,0.1,cent USD/kWh,stated number,,not stated (parameters sourced to OECD 2015),USD,"Table 2, p. 46"
+indonesia2021,contingency,20,% of overnight cost,stated number,,not stated (parameters sourced to OECD 2015),USD,p. 46
+indonesia2021,own_use,5,%,stated number,,not stated (parameters sourced to OECD 2015),USD,"Table 2, p. 46"
+indonesia2021,idc_method,null,,not stated,,not stated (parameters sourced to OECD 2015),USD,whole text read
+indonesia2021,tax,null,,not stated,,not stated (parameters sourced to OECD 2015),USD,whole text read
+indonesia2021,spending_profile,null,,not stated,,not stated (parameters sourced to OECD 2015),USD,whole text read
+indonesia2023,capital_cost,"""3600 / 3950 / 1500 (2009); 8203.56 / 9001.13 / 3418.15 (2030)""",USD/kW,stated number,,2030 (2009 costs inflated at 4% a year),USD,Table 5; sec 3.2.1
+indonesia2023,construction_time,"""4 / 4 / 5""",years,stated number,,2030 (2009 costs inflated at 4% a year),USD,Table 4 and Table 5
+indonesia2023,discount_rate,"""5, 7, 10""",%,stated number,not stated,2030 (2009 costs inflated at 4% a year),USD,sec 3.2.1 assumptions
+indonesia2023,capacity_factor,"""85 / 85 / 90""",%,stated number,,2030 (2009 costs inflated at 4% a year),USD,Table 4 and Table 5
+indonesia2023,economic_life,"""40 / 40 / 40""",years,stated number,,2030 (2009 costs inflated at 4% a year),USD,Table 4 and Table 5
+indonesia2023,om_fixed,null,,combined,,2030 (2009 costs inflated at 4% a year),USD,Table 5
+indonesia2023,om_variable,null,,combined,,2030 (2009 costs inflated at 4% a year),USD,Table 5
+indonesia2023,fuel,"""0.0141 / 0.0107 / 0.0209 (2009); 0.03213 / 0.02438 / 0.04763 (2030)""",USD/kW as printed,combined,,2030 (2009 costs inflated at 4% a year),USD,Table 5
+indonesia2023,decommissioning,"""9-15% of capital cost; or 0.016 (5%) / 0.01 (10%) USD/kWh for big reactors; US 0.01-0.02 USD/kWh""",mixed,stated range,,2030 (2009 costs inflated at 4% a year),USD,sec 3.2.1
+indonesia2023,waste,0.001,USD/kWh,stated number,,2030 (2009 costs inflated at 4% a year),USD,sec 3.2.1
+indonesia2023,owners_cost,"""20% (owner fees and backup expenses)""",% of overnight cost,share only,,2030 (2009 costs inflated at 4% a year),USD,sec 3.2.1
+indonesia2023,idc_method,"""30% of capital at 5 years, 40% at 7 years""",% of capital,share only,,2030 (2009 costs inflated at 4% a year),USD,sec 3.2.1
+indonesia2023,inflation,4,%/year,stated number,,2030 (2009 costs inflated at 4% a year),USD,Table 5; sec 3.2.1
+indonesia2023,nuclear_liability,"""250 billion""",IDR (reactors up to 500 MWe),stated number,,2030 (2009 costs inflated at 4% a year),USD,sec 3.2.1
+indonesia2026b,capital_cost,"""1000 to 6250, by design""",USD/kWe,stated number,,not stated,USD,Table 1
+indonesia2026b,construction_time,55,months,stated number,,not stated,USD,Table 7
+indonesia2026b,discount_rate,"""5, 7, 10""",%,stated number,nominal for the system model (sec 2.3.1); not stated for the SMR model,not stated,USD,secs 2.3.1 and 2.4.1
+indonesia2026b,capacity_factor,93,%,stated number,,not stated,USD,Table 7
+indonesia2026b,economic_life,60,years,stated number,,not stated,USD,Table 2; Table 7
+indonesia2026b,om_fixed,136,USD/kWe-year,stated number,,not stated,USD,Table 7
+indonesia2026b,om_variable,2.6,USD/MWh,stated number,,not stated,USD,Table 7
+indonesia2026b,fuel,9.1,USD/MWh,combined,,not stated,USD,Table 7
+indonesia2026b,decommissioning,null,,combined,,not stated,USD,Table 7
+indonesia2026b,waste,null,,not stated,,not stated,USD,whole text read
+indonesia2026b,inflation,5,%,stated number,,not stated,USD,sec 2.3.1
+indonesia2026b,spending_profile,"""spread over the construction period""",,not stated,,not stated,USD,sec 2.4.1
+indonesia2026b,idc_method,null,,not stated,,not stated,USD,whole text read
+indonesia2026b,replacement,20,% of initial capital cost,stated number,,not stated,USD,sec 2.2.1
+indonesia2026b,scaling_exponent,0.6,,stated number,,not stated,USD,"sec 2.4.1, equation 10"
+indonesia2026b,system_project_life,36,years,stated number,,not stated,USD,sec 2.3.1
+indonesia2026b,distributions,null,,not stated,,not stated,USD,Table 8
+mexico2004,capital_cost,1300,USD/kWe overnight,stated number,,not stated,USD,"Table III, p.4"
+mexico2004,construction_time,4,years,stated number,,not stated,USD,"Table VI, p.6"
+mexico2004,discount_rate,8,%,stated number,not stated,not stated,USD,"text above Table V, p.5; also 5 and 10 in Figure 4"
+mexico2004,capacity_factor,0.87,fraction,stated number,,not stated,USD,"Table III, p.4"
+mexico2004,economic_life,40,years,stated number,,not stated,USD,"Table III, p.4"
+mexico2004,om_fixed,8.19,USD/MWh,combined,,not stated,USD,"Table VIII, p.6"
+mexico2004,om_variable,null,,combined,,not stated,USD,
+mexico2004,fuel,2.94,USD/MWh,stated number,,not stated,USD,"Table VII, p.6"
+mexico2004,spending_profile,"[5.4, 20.5, 59.62, 14.6]",% per year,stated number,,not stated,USD,"Table VI, p.6"
+mexico2004,idc_method,"""yearly spending compounded at the discount rate (factor fvp)""",,stated number,,not stated,USD,"Eq. 3, p.5"
+mexico2004,thermal_efficiency,33,%,stated number,,not stated,USD,"Table III, p.4"
+mexico2004,decommissioning,null,,not stated,,not stated,USD,
+mexico2004,waste,null,,not stated,,not stated,USD,
+mexico2004,first_core,null,,not stated,,not stated,USD,
+mexico2004,contingency,null,,not stated,,not stated,USD,
+mexico2004,owners_cost,null,,not stated,,not stated,USD,
+mexico2004,tax,null,,not stated,,not stated,USD,
+mexico2004,inflation,null,,not stated,,not stated,USD,
+mexico2004,debt_share,null,,not stated,,not stated,USD,
+mexico2004,cost_of_debt,null,,not stated,,not stated,USD,
+mexico2004,cost_of_equity,null,,not stated,,not stated,USD,
+mexico2004,degradation,null,,not stated,,not stated,USD,
+mexico2021,capital_cost,5241,"USD/kWe, overnight",stated number,,not stated,USD,Table 1
+mexico2021,construction_time,null,,not stated,,not stated,USD,
+mexico2021,discount_rate,4.84,%,stated number,not stated,not stated,USD,Table 1; section 4.1
+mexico2021,capacity_factor,85,%,stated number,,not stated,USD,Table 1
+mexico2021,economic_life,60,years,stated number,,not stated,USD,Table 1
+mexico2021,om_fixed,11.0,USD/MWh,combined,,not stated,USD,section 3.1.3; Table 4
+mexico2021,om_variable,null,,combined,,not stated,USD,
+mexico2021,fuel,9.33,USD/MWh,stated number,,not stated,USD,section 3.1.2; Table 4
+mexico2021,own_use,3.5,%,stated number,,not stated,USD,Table 1
+mexico2021,idc_method,null,,not stated,,not stated,USD,
+mexico2021,tax,null,,not stated,,not stated,USD,
+mexico2021,decommissioning,null,,not stated,,not stated,USD,
+mexico2021,waste,null,,not stated,,not stated,USD,
+mongolia2026,capital_cost,12320,"USD/kW overnight, on budget, 2026 dollars; source plant 5500/8000/10000 before escalation and scaling; floor 9160",stated number,,2026,"USD (real 2026; 2022 inputs escalated by US CPI, 14.5%)",p. 10; Tables 19 and 21
+mongolia2026,construction_time,"[43, 55, 132]","months low/central/high (on budget 55); Monte Carlo lognormal, median 10.9 years",stated number,,2026,"USD (real 2026; 2022 inputs escalated by US CPI, 14.5%)",Tables 18-19
+mongolia2026,discount_rate,9,%; 6% beside it,stated number,real,2026,"USD (real 2026; 2022 inputs escalated by US CPI, 14.5%)",p. 10; Section A2.2
+mongolia2026,capacity_factor,"[93, 85, 70]",% low-cost/central/high-cost; central 85,stated number,,2026,"USD (real 2026; 2022 inputs escalated by US CPI, 14.5%)",Table 19; p. 14
+mongolia2026,economic_life,"[60, 40, 30]",years low-cost/central/high-cost; central 40,stated number,,2026,"USD (real 2026; 2022 inputs escalated by US CPI, 14.5%)",Table 19
+mongolia2026,om_fixed,"[118, 136, 216]",USD/kW-yr before escalation; base stack 20.9 USD/MWh plus 5.2 per-site fees and insurance,stated number,,2026,"USD (real 2026; 2022 inputs escalated by US CPI, 14.5%)",Tables 19 and 21
+mongolia2026,om_variable,"[2.2, 2.6, 2.8]",USD/MWh before escalation; base stack 3.0,stated number,,2026,"USD (real 2026; 2022 inputs escalated by US CPI, 14.5%)",Tables 19 and 21
+mongolia2026,fuel,"[10, 11, 12.1]",USD/MWh before escalation; base stack 12.6,stated number,,2026,"USD (real 2026; 2022 inputs escalated by US CPI, 14.5%)",Tables 19 and 21
+mongolia2026,decommissioning,"""860-1430""","USD/kWe, 2026 dollars; 0.5 USD/MWh in the stack",stated number,,2026,"USD (real 2026; 2022 inputs escalated by US CPI, 14.5%)",p. 51; Table 21
+mongolia2026,waste,1.1,"USD/MWh, spent fuel flat fee",stated number,,2026,"USD (real 2026; 2022 inputs escalated by US CPI, 14.5%)",Table 21
+mongolia2026,idc_method,"""k(r,T) = [(1+r)^T - 1]/[T ln(1+r)]; 2,590 USD/kW in the base stack (at 8.4%)""",,stated formula,,2026,"USD (real 2026; 2022 inputs escalated by US CPI, 14.5%)",Eq. (2); Table 21
+mongolia2026,spending_profile,"""spread evenly over construction""",,stated assumption,,2026,"USD (real 2026; 2022 inputs escalated by US CPI, 14.5%)",p. 47
+mongolia2026,cost_overrun_ratio,"""lognormal, median 1.36, log-sd 0.57, floor 0.68, times first-of-a-kind term (median 1, log-sd 0.30)""",,stated distribution,,2026,"USD (real 2026; 2022 inputs escalated by US CPI, 14.5%)",Table 18; p. 12
+thailand2010,capital_cost,56.0,million THB/MW,stated number,,Figure 3 axis: 2007 dollars; Table 1 cost data: EGAT 2008,"THB (inputs), USD (Figure 3)","Table 1, p 37"
+thailand2010,construction_time,null,,not stated,,Figure 3 axis: 2007 dollars; Table 1 cost data: EGAT 2008,"THB (inputs), USD (Figure 3)",
+thailand2010,discount_rate,5,% (called interest rate),stated number,not stated,Figure 3 axis: 2007 dollars; Table 1 cost data: EGAT 2008,"THB (inputs), USD (Figure 3)",p 38
+thailand2010,capacity_factor,90,%,stated number,,Figure 3 axis: 2007 dollars; Table 1 cost data: EGAT 2008,"THB (inputs), USD (Figure 3)",Table 1
+thailand2010,economic_life,30,years,stated number,,Figure 3 axis: 2007 dollars; Table 1 cost data: EGAT 2008,"THB (inputs), USD (Figure 3)",Table 1
+thailand2010,om_fixed,0.39,million THB/MW (per year not stated),stated number,,Figure 3 axis: 2007 dollars; Table 1 cost data: EGAT 2008,"THB (inputs), USD (Figure 3)",Table 1
+thailand2010,om_variable,0.28,THB/kWh,stated number,,Figure 3 axis: 2007 dollars; Table 1 cost data: EGAT 2008,"THB (inputs), USD (Figure 3)",Table 1
+thailand2010,fuel,28,THB/MBTU,stated number,,Figure 3 axis: 2007 dollars; Table 1 cost data: EGAT 2008,"THB (inputs), USD (Figure 3)",Table 1
+thailand2010,decommissioning,null,,not stated,,Figure 3 axis: 2007 dollars; Table 1 cost data: EGAT 2008,"THB (inputs), USD (Figure 3)",
+thailand2010,waste,null,,not stated,,Figure 3 axis: 2007 dollars; Table 1 cost data: EGAT 2008,"THB (inputs), USD (Figure 3)",
+thailand2010,first_core,null,,not stated,,Figure 3 axis: 2007 dollars; Table 1 cost data: EGAT 2008,"THB (inputs), USD (Figure 3)",
+thailand2010,contingency,null,,not stated,,Figure 3 axis: 2007 dollars; Table 1 cost data: EGAT 2008,"THB (inputs), USD (Figure 3)",
+thailand2010,owners_cost,null,,not stated,,Figure 3 axis: 2007 dollars; Table 1 cost data: EGAT 2008,"THB (inputs), USD (Figure 3)",
+thailand2010,idc_method,null,,not stated,,Figure 3 axis: 2007 dollars; Table 1 cost data: EGAT 2008,"THB (inputs), USD (Figure 3)",
+thailand2010,tax,null,,not stated,,Figure 3 axis: 2007 dollars; Table 1 cost data: EGAT 2008,"THB (inputs), USD (Figure 3)",
+thailand2010,inflation,null,,not stated,,Figure 3 axis: 2007 dollars; Table 1 cost data: EGAT 2008,"THB (inputs), USD (Figure 3)",
+thailand2010,debt_share,null,,not stated,,Figure 3 axis: 2007 dollars; Table 1 cost data: EGAT 2008,"THB (inputs), USD (Figure 3)",
+thailand2010,cost_of_debt,null,,not stated,,Figure 3 axis: 2007 dollars; Table 1 cost data: EGAT 2008,"THB (inputs), USD (Figure 3)",
+thailand2010,cost_of_equity,null,,not stated,,Figure 3 axis: 2007 dollars; Table 1 cost data: EGAT 2008,"THB (inputs), USD (Figure 3)",
+thailand2010,spending_profile,null,,not stated,,Figure 3 axis: 2007 dollars; Table 1 cost data: EGAT 2008,"THB (inputs), USD (Figure 3)",
+thailand2010,degradation,null,,not stated,,Figure 3 axis: 2007 dollars; Table 1 cost data: EGAT 2008,"THB (inputs), USD (Figure 3)",
+uganda2022,capital_cost,"{""SMR"": 6183, ""Adv-PWR"": 6034}","USD/kW, overnight",stated number,,2020,USD (2020),Table 3
+uganda2022,construction_time,null,,not stated,,2020,USD (2020),"No number in Tables 2-3, the formula or the text. Section 2.2 only lists it among the model's capacity attributes"
+uganda2022,discount_rate,5,%; also 8 and 10 for the energy model,stated number,not stated,2020,USD (2020),Section 3.5; Table 2
+uganda2022,capacity_factor,90,%,stated number,,2020,USD (2020),Table 3
+uganda2022,economic_life,60,years,stated number,,2020,USD (2020),Table 3
+uganda2022,om_fixed,"{""SMR"": 95.48, ""Adv-PWR"": 122.26}",USD/kW-year,stated number,,2020,USD (2020),Table 3
+uganda2022,om_variable,"{""SMR"": 3.02, ""Adv-PWR"": 2.38}",USD/MWh,stated number,,2020,USD (2020),Table 3
+uganda2022,fuel,7,"USD/MWh as labelled; heat rate 10,455 Btu/kWh",stated number,,2020,USD (2020),Table 3
+uganda2022,idc_method,null,,not stated,,2020,USD (2020),no term for interest during construction in Eq. (2)
+uzbekistan2026,capital_cost,"{""VVER-1000"": 4250, ""RITM-200N"": 9091}","USD/kW, overnight, excludes interest during construction",stated number,,2030 (Table 3 note: 'Costs in 2030 U.S. dollars'),USD,Table 3
+uzbekistan2026,construction_time,"{""VVER-1000"": 7, ""RITM-200N"": 5}",years,stated number,,2030 (Table 3 note: 'Costs in 2030 U.S. dollars'),USD,Table 3 (RITM-200N period is an assumption of the study)
+uzbekistan2026,discount_rate,10,%,stated number,real,2030 (Table 3 note: 'Costs in 2030 U.S. dollars'),USD,Abstract; Section 2.6 (alternative 4% on nuclear capital)
+uzbekistan2026,capacity_factor,85,% (called availability; no separate LCOE capacity factor seen),stated number,,2030 (Table 3 note: 'Costs in 2030 U.S. dollars'),USD,Table 3
+uzbekistan2026,economic_life,60,years,stated number,,2030 (Table 3 note: 'Costs in 2030 U.S. dollars'),USD,Table 3
+uzbekistan2026,om_fixed,"{""VVER-1000"": 184.73, ""RITM-200N"": 121.99}",USD/kW-yr,stated number,,2030 (Table 3 note: 'Costs in 2030 U.S. dollars'),USD,Table 3
+uzbekistan2026,om_variable,"{""VVER-1000"": 9.28, ""RITM-200N"": 3.19}",USD/MWh,stated number,,2030 (Table 3 note: 'Costs in 2030 U.S. dollars'),USD,Table 3
+uzbekistan2026,fuel,0.32,"USD/GJ (efficiency: VVER-1000 39.0%, RITM-200N 29.0%)",stated number,,2030 (Table 3 note: 'Costs in 2030 U.S. dollars'),USD,Table 3
+uzbekistan2026,idc_method,"""added over the construction period at the financing rate; spending profile not given in the parts read""",,not stated as a formula,,2030 (Table 3 note: 'Costs in 2030 U.S. dollars'),USD,Table 3 note
+uzbekistan2026smr,capital_cost,9090,"USD/kW gross, without interest during construction; Monte Carlo 9090/12000/20000",stated number,,2025,"USD (2025, by US GDP deflator)","Table 2; pp. 469, 471"
+uzbekistan2026smr,construction_time,5,years; Monte Carlo 4/6/10,stated number,,2025,"USD (2025, by US GDP deflator)",Table 2; Abstract
+uzbekistan2026smr,discount_rate,"[3, 7, 10]","%, pre-tax",stated number,real,2025,"USD (2025, by US GDP deflator)","pp. 466, 470"
+uzbekistan2026smr,capacity_factor,0.85,fraction; Monte Carlo 0.65/0.85/0.92,stated number,,2025,"USD (2025, by US GDP deflator)",p. 472; Table 2
+uzbekistan2026smr,economic_life,40,years (design life 60; 60 only as a check),stated number,,2025,"USD (2025, by US GDP deflator)",Table 2; p. 470
+uzbekistan2026smr,om_fixed,150,USD/kW-yr; Monte Carlo 100/150/220,stated number,,2025,"USD (2025, by US GDP deflator)",p. 472; Table 2
+uzbekistan2026smr,om_variable,null,,not stated,,2025,"USD (2025, by US GDP deflator)",no separate nuclear variable O&M in formula (1)
+uzbekistan2026smr,fuel,11,USD/MWh; Monte Carlo 8/11/16,stated number,,2025,"USD (2025, by US GDP deflator)",p. 472; Table 2
+uzbekistan2026smr,decommissioning,0.1,"share of overnight cost, discounted from end of life",stated number,,2025,"USD (2025, by US GDP deflator)",pp. 469-470
+uzbekistan2026smr,idc_method,"""phi = [(1+r)^Tc - 1]/[Tc ln(1+r)]""",,stated formula,,2025,"USD (2025, by US GDP deflator)",Eq. (3)
+uzbekistan2026smr,spending_profile,"""uniform, w(s) = 1""",,stated assumption,,2025,"USD (2025, by US GDP deflator)",p. 469
+vietnam2026,capital_cost,"{""2030"": 7500, ""2040"": 6000, ""2050"": 5000}","USD/kWe, overnight",stated number,,2025,USD (constant 2025),Table 1; Section 2.1
+vietnam2026,construction_time,"{""2030"": 8.0, ""2040"": 6.0, ""2050"": 4.0}",years,stated number,,2025,USD (constant 2025),Table 1
+vietnam2026,discount_rate,10,%,stated number,real,2025,USD (constant 2025),Section 2.2; Table 2
+vietnam2026,capacity_factor,"{""2030"": 91.0, ""2040"": 91.5, ""2050"": 92.0}",%,stated number,,2025,USD (constant 2025),Table 1 (derived from DEPP3 outage assumptions)
+vietnam2026,economic_life,"{""2030"": 45, ""2040"": 50, ""2050"": 55}",years,stated number,,2025,USD (constant 2025),Table 1
+vietnam2026,om_fixed,"{""2030"": 110.0, ""2040"": 105.0, ""2050"": 102.0}",USD/kW-year,stated number,,2025,USD (constant 2025),Table 1
+vietnam2026,om_variable,"{""2030"": 2.2, ""2040"": 2.15, ""2050"": 2.1}",USD/MWh,stated number,,2025,USD (constant 2025),Table 1
+vietnam2026,fuel,12.66,USD/MWh,stated number,,2025,USD (constant 2025),Table 2; Section 2.3
+vietnam2026,decommissioning,null,,not stated,,2025,USD (constant 2025),Section 2.2
+vietnam2026,waste,null,,combined,,2025,USD (constant 2025),Section 2.3: INL fuel value includes spent-fuel packaging and final disposal; no interim storage
+vietnam2026,owners_cost,null,,not stated,,2025,USD (constant 2025),Section 3.8: listed among items the model does not quantify
+vietnam2026,idc_method,"""FSIM = 0.5[1+exp(x)]/[1+(x/pi)^2] - 1, x = ln(1+r)*T; multiplier 1+FSIM on OCC""",,stated formula,,2025,USD (constant 2025),Section 2.2
+vietnam2026,spending_profile,"""INL analytical S-curve (reference); uniform mid-year M=(1+r)^0.5[(1+r)^T-1]/(rT); prepaid M=(1+r)^T""",,stated formula,,2025,USD (constant 2025),Section 2.2
